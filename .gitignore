@@ -1,0 +1,11 @@
+# === CLOSED-SOURCE WHITELIST MODE ===
+# Block EVERYTHING by default (no src/, no gradle, no tools, no .env tokens!)
+*
+
+# Allow ONLY public showcase, version history & license files:
+!.gitignore
+!README.md
+!CHANGELOG.md
+!LICENSE
+!media/
+!media/**
